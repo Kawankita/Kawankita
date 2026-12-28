@@ -1,86 +1,101 @@
-<h1 align="center">Hi 👋, I'm Rizky Afriansyah</h1> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Frontend+Web+Developer;Informatics+Student;Deep+Learning+%26+Computer+Vision+Enthusiast;Based+in+Indonesia+%F0%9F%87%AE%F0%9F%87%A9" alt="Typing SVG" /> </p> 
-<p align="center"> 
- <a href="https://PORTFOLIO-URL-ANDA"><img src="https://img.shields.io/badge/Portfolio-Visit-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> <a href="mailto:rizkyafriansyah@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> 
-</p>
----
+<div align="center">
+  <img src="./assets/g1.jpg" width="100%" alt="Rizky Afriansyah Header Banner" />
+</div>
 
-### 👨‍💻 About Me
+<br />
 
-- 🎓 Informatics student at **Universitas Muhammadiyah Riau**
-- 🌐 Frontend Web Developer passionate about building clean, responsive, and user-friendly interfaces
-- 🧠 Interested in **Deep Learning & Computer Vision**. My thesis focuses on palm oil fruit ripeness classification
-- 🌱 Continuously learning and building new projects
-- 📫 Reach me at **rizkyafriansyah@gmail.com**
+<h1 align="center">Hi 👋, I'm Rizky</h1>
 
----
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/></a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
-</p>
-
-| Category | Technologies |
-|---|---|
-| 🎨 **Frontend** | HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS |
-| ⚙️ **Backend** | PHP |
-| 🖌️ **Design** | Figma |
-| 🤖 **AI / ML** | Python, TensorFlow/Keras, scikit-learn, OpenCV |
-| 🧰 **Tools** | Git, GitHub, VS Code, Google Colab |
-
----
-
-### 🚀 Featured Projects
-
-#### 🌐 Portfolio Website
-My personal portfolio website, showcasing my projects and skills.
-🔗 **[View Portfolio](https://PORTFOLIO-URL-ANDA)** · 📂 **[Source Code](https://github.com/Kawankita/NAMA-REPO-PORTFOLIO)**
-
-#### 🌴 Oil Palm Fruit Ripeness Classification: ResNet-50 + CBAM
-A deep learning model that classifies the ripeness of oil palm fresh fruit bunches (*unripe, ripe, overripe*) using **3,375 images**. It is built on a ResNet-50 architecture enhanced with the **CBAM** attention module.
-
-| Data Split | Accuracy | Macro F1-Score |
-|---|---|---|
-| 80:10:10 | 96.00% | 96.00% |
-| 90:10 | **99.12%** | **99.12%** |
-
-`Python` `TensorFlow` `Keras` `CBAM` `ResNet-50` `Transfer Learning`
-📂 **[View Repository](https://github.com/Kawankita/sawit-resnet50-cbam)**
-
-<!-- Add more projects here using the same format -->
-
----
-
-### 📊 GitHub Stats
+<h3 align="center">Full-Stack Web Developer & AI Enthusiast</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kawankita&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kawankita&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-### 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://PORTFOLIO-URL-ANDA"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <a href="mailto:rizkyafriansyah@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/USERNAME-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://instagram.com/USERNAME-IG"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&lines=Crafted+Interfaces.+Real+Systems.;Next.js+%C2%B7+TypeScript+%C2%B7+GSAP+%C2%B7+Lenis;Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <i>"Code is like humor. When you have to explain it, it's bad."</i> 😄
+  <sub>Building editorial web experiences, full-stack products, and applied AI systems from Pekanbaru, Indonesia.</sub>
 </p>
 
-<p align="center">⭐ Thanks for stopping by my profile! ⭐</p>
+<br />
+
+<h3 align="center">🚀 About Me</h3>
+
+<img align="right" width="235" src="./assets/g2.jpg" alt="Monochrome Halftone Eye" />
+
+**Rizky Afriansyah** (also known as **Ryxxz**) — an Informatics student at **Universitas Muhammadiyah Riau** and founder of **Ryxz Studio**, focused on modern web engineering and applied artificial intelligence.
+
+I build high-craft, production-ready web applications and editorial interfaces—from full-stack platforms like **[NeatWash](https://neatwash.vercel.app/)** (**Next.js**, **Supabase**, **Midtrans QRIS**, **WhatsApp Bot**) to bilingual corporate and agency websites like **[NusaVektor](https://nusavektor-webprofile.vercel.app/)**, **[CSA Dental House](https://csadentalhouse.vercel.app)**, and **[Sidekick](https://sidekick-azure.vercel.app/)**.
+
+On the research side, I explore **Deep Learning**, **Computer Vision**, and **NLP** with **PyTorch**, **TensorFlow/Keras**, and **scikit-learn**—including palm oil ripeness classification (**[ResNet-50 + CBAM](https://github.com/Kawankita/sawit-resnet50-cbam)**, 99.12% accuracy), plant disease & fish species classification, and Indonesian sentiment analysis.
+
+My goal is simple: combine pixel-precise design, fluid motion, and reliable engineering to create digital systems that last.
+
+<br clear="right" />
+
+<br />
+
+<h3 align="center">🤝 Connect</h3>
+
+<p align="center">
+  <a href="https://github.com/Kawankita" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://ryxxz.vercel.app/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vercel" width="40" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/rizkyafyx" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="mailto:rizkyafriansyah90@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail" />
+  </a>
+  <!-- Uncomment baris di bawah ini setelah mengganti USERNAME-LINKEDIN dengan username LinkedIn Anda
+  &nbsp;
+  <a href="https://linkedin.com/in/USERNAME-LINKEDIN" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
+  </a>
+  -->
+</p>
+
+<br />
+
+<h3 align="center">💻 Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,php,mysql,supabase,vercel,figma&perline=11" alt="Web & Design Stack" />
+  <br />
+  <br />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,git,github,vscode&perline=8" alt="AI & Tools Stack" />
+</p>
+
+<br />
+
+<h3 align="center">✨ Selected Work</h3>
+
+| Project | Focus | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **[NeatWash](https://github.com/Kawankita/neatwash)** | Full-stack pickup & delivery laundry app with real-time tracking, Midtrans QRIS & WA Bot | `Next.js` `Supabase` `Midtrans` | [Live](https://neatwash.vercel.app/) |
+| **[CSA Dental House](https://github.com/Kawankita/Candy-Shirley-Aesthetic-Dental-House)** | Bilingual (ID/EN) editorial dental clinic website in Pekanbaru | `Next.js` `Tailwind` `Lenis` | [Live](https://csadentalhouse.vercel.app) |
+| **[NusaVektor](https://github.com/Kawankita/nusavektor-webprofile)** | Bilingual B2B strategy & operations consulting company profile | `Next.js 16` `GSAP` `Motion` | [Live](https://nusavektor-webprofile.vercel.app/) |
+| **[Sidekick](https://github.com/Kawankita/sidekick)** | High-contrast editorial creative production agency website | `Next.js` `Tailwind v4` `GSAP` | [Live](https://sidekick-azure.vercel.app/) |
+| **[Sawit ResNet-50 + CBAM](https://github.com/Kawankita/sawit-resnet50-cbam)** | Oil palm ripeness classification (3,375 images) — **99.12%** acc (90:10) | `Python` `TensorFlow` `Keras` | [Repo](https://github.com/Kawankita/sawit-resnet50-cbam) |
+| **[Plant & Fish CV + Gojek NLP](https://github.com/Kawankita?tab=repositories)** | MobileNetV2, ResNet-50 & Indonesian SVM Sentiment Analysis (MIT) | `PyTorch` `scikit-learn` `Jupyter` | [Repos](https://github.com/Kawankita?tab=repositories) |
+
+<br />
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Kawankita&theme=dark&hide_border=false&background=0D1117&border=21262D&ring=58A6FF&fire=E6EDF3&currStreakLabel=848D97&sideLabels=848D97&dates=6E7681" alt="GitHub Streak Stats" />
+</p>
+
+<br />
+
+<h3 align="center">📈 Activity Graph</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kawankita&bg_color=0D1117&color=848D97&line=58A6FF&point=E6EDF3&area=true&area_color=1F6FEB&hide_border=false&custom_title=Kawankita's%20Contribution%20Graph" width="100%" alt="Kawankita Contribution Graph" />
+</p>
