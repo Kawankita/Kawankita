@@ -1,5 +1,5 @@
-<div align="center">
-  <img src="./assets/g1.jpg" width="100%" alt="Rizky Afriansyah Header Banner" />
+ <div align="center">
+  <img src="./g1.jpg" width="100%" alt="Rizky Afriansyah Header Banner" />
 </div>
 
 <br />
@@ -20,7 +20,7 @@
 
 <h3 align="center">🚀 About Me</h3>
 
-<img align="right" width="235" src="./assets/g2.jpg" alt="Monochrome Halftone Eye" />
+<img align="right" width="235" src="./g2.jpg" alt="Monochrome Halftone Eye" />
 
 **Rizky Afriansyah** (also known as **Ryxxz**) — an Informatics student at **Universitas Muhammadiyah Riau** and founder of **Ryxz Studio**, focused on modern web engineering and applied artificial intelligence.
 
